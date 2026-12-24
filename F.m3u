@@ -101,10 +101,12 @@ https://livevlisctcdnw.seenow.vn/mean/BOXHIT/manifest.mpd
 https://freem3u.xyz/api/live/play.m3u8?vid=215
 #EXTINF:-1 tvg-id="antvhd" group-title="💚[THIẾT YẾU]" tvg-logo="https://i.imgur.com/7l2gVn9.png",ANTV
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?vid=20
+#https://freem3u.xyz/api/live/play.m3u8?vid=20
+https://1011154949.vnns.net/CDN-FPT02/ANTV-SD-720p/playlist.m3u8
 #EXTINF:-1 tvg-id="qpvnhd" group-title="💚[THIẾT YẾU]" tvg-logo="https://i.imgur.com/WUaEBQZ.png",QPVN
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?vid=19
+#https://freem3u.xyz/api/live/play.m3u8?vid=19
+https://1011154949.vnns.net/CDN-FPT02/QPTV-SD-720p/playlist.m3u8
 #EXTINF:-1 tvg-id="sctv2hd" group-title="💚[THIẾT YẾU]" tvg-logo="https://i.imgur.com/sURj0j4.png",SCTV2
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://freem3u.xyz/api/live/play.m3u8?vid=201
