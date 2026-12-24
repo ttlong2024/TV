@@ -19,16 +19,16 @@ https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv6__vtv720p-h264/index.m
 https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv10__vtv720p-h264/index.m3u8
 
 #EXTINF:-1 tvg-id="htv2hd" group-title="💛[HTV]" tvg-logo="https://raw.githubusercontent.com/ttlong2024/Pics/refs/heads/main/HTV2.png",HTV2
-#https://freem3u.xyz/api/live/play.m3u8?vid=191
-https://vmttv.dpdns.org/tv360/?id=htv2
+https://freem3u.xyz/api/live/play.m3u8?vid=191
+#https://vmttv.dpdns.org/tv360/?id=htv2
 
 #EXTINF:-1 tvg-id="htv7hd" group-title="💛[HTV]" tvg-logo="https://raw.githubusercontent.com/ttlong2024/Pics/refs/heads/main/HTV7.png",HTV7
-#https://freem3u.xyz/api/live/play.m3u8?vid=193
-https://vmttv.dpdns.org/tv360/?id=htv7-hd
+https://freem3u.xyz/api/live/play.m3u8?vid=193
+#https://vmttv.dpdns.org/tv360/?id=htv7-hd
 
 #EXTINF:-1 tvg-id="htv9hd" group-title="💛[HTV]" tvg-logo="https://raw.githubusercontent.com/ttlong2024/Pics/refs/heads/main/HTV9.png",HTV9
-#https://freem3u.xyz/api/live/play.m3u8?vid=194
-https://vmttv.dpdns.org/tv360/?id=htv9-hd
+https://freem3u.xyz/api/live/play.m3u8?vid=194
+#https://vmttv.dpdns.org/tv360/?id=htv9-hd
 
 #EXTINF:-1 tvg-id="htvthethaohd" group-title="💛[HTV]" tvg-logo="https://raw.githubusercontent.com/ttlong2024/Pics/refs/heads/main/HTVTT.png",HTV THỂ THAO
 #https://dethich.pw/htvthethao/index.m3u8
